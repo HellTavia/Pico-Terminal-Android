@@ -1,0 +1,4 @@
+Brython 3.15.0 (www/src/brython.js), one change in $B.ast.ImportFrom.prototype.to_js:
+"from m import name" inside a function that declares "global name" stored the
+name in the function's locals. The patched code passes the binding scope for
+every imported name (the same path Brython already uses for "import ... as").

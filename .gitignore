@@ -1,0 +1,13 @@
+# fichiers à fournir soi-même, à ne pas publier
+fs/
+toolchain/
+web/brython/
+devdata/
+android/build/
+android/out/
+*.p12
+*.jks
+*.apk
+__pycache__/
+*.keystore
+local.properties
